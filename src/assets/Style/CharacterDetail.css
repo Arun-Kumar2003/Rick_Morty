@@ -1,0 +1,20 @@
+.character-details {
+  padding: 40px;
+  text-align: center;
+  background: #f9fafb;
+  min-height: 80vh;
+}
+
+.character-details img {
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.character-details h2 {
+  margin-bottom: 15px;
+}
+
+.character-details p {
+  margin: 8px 0;
+  font-size: 16px;
+}

@@ -1,0 +1,21 @@
+.home {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(to right, #1e3a8a, #9333ea);
+  color: white;
+  text-align: center;
+}
+
+.home button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: #1e3a8a;
+  font-weight: bold;
+  cursor: pointer;
+}
